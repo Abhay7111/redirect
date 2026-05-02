@@ -33,13 +33,30 @@
 </head>
 <body>
     <div class="container">
+        <div>
+            <img src="./Generated Image August 02, 2025 - 2_29AM.jpeg" alt="Image 404" style="max-width: 20%; height: auto;" />
+        </div>
         <h2>Redirecting to Abhay Vishwakarma's Portfolio</h2>
         <p>Please wait a moment while we take you there...</p>
-        <p class="loader">Loading...</p>
+        <p class="loader">Loading...</p><div class="timer-box" id="countdown">5</div>
         <p style="font-size: 0.9em; color: #666;">
             If you are not redirected automatically, 
             <a href="https://abhay7111.netlify.app/" style="color: #3498db;">click here</a>.
         </p>
     </div>
+    <script>
+        let seconds = 5;
+        const display = document.querySelector('#countdown');
+
+        const interval = setInterval(() => {
+            seconds--;
+            display.innerText = seconds;
+
+            if (seconds <= 0) {
+                clearInterval(interval);
+                window.location.href = "https://abhay7111.netlify.app/";
+            }
+        }, 1000);
+    </script>
 </body>
 </html>
